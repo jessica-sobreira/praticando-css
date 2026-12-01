@@ -89,7 +89,6 @@ body {
   border: 2px solid transparent;
   border-image: linear-gradient(180deg, #3ba1cd 0%, #1572b7 100%) 1;
   cursor: pointer;
-  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
 }
 
 .banner button:hover {
