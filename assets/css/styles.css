@@ -95,7 +95,6 @@ body {
 .banner button:hover {
   background-color: rgba(51, 168, 219, 0.15);
   color: #6bc4eb;
-  transform: translateY(-2px);
 }
 
 .banner button a {
